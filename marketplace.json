@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    {
+      "name": "company-copilot-workflows",
+      "displayName": "Company Workflow Plugin",
+      "description": "Structured development workflow agents — Requirements, Design, Architecture, Planning, TDD Implementation, Debugging, and Code Review. Includes Jira integration and local docs support.",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "vosbek/superpowers-github"
+      },
+      "tags": ["workflow", "tdd", "requirements", "jira", "planning", "review"]
+    }
+  ]
+}
